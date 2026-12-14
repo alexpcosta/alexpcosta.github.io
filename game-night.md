@@ -10,7 +10,7 @@ For help, email [Alexandre Costa](mailto:alexpcosta@gmail.com). Include your tvO
 
 ## Privacy policy
 
-Game Night 1.0 for Apple TV does not send player data to the developer or third parties. It has no accounts, tracking, analytics, ads or active purchases.
+Game Night for Apple TV has no game accounts, ads or cross-app tracking. The optional Launch Collection is a one-time purchase. Apple handles payment. Game Night uses RevenueCat to check access, validate and restore purchases, and report purchase analytics. RevenueCat processes an anonymous app identifier, purchase history and technical details such as app version and storefront. Game Night does not link purchases to team names or send answers or scores to RevenueCat.
 
 Local network access lets Apple TV serve the controller page to phones. Team names, answers and scores travel over the local network using unencrypted HTTP. Use a trusted network and nicknames. People in the room can see team names and scores. The live session ends when the app quits.
 
