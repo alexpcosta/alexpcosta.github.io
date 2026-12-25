@@ -1,12 +1,16 @@
 # Game support
 
-Get help with Game Night, Terra, Terra Flags, Terra Origins, their three Training games and Chronos.
+Get help with Game Night, Terra, Terra Flags, Terra Origins, their three Training games, Chronos, Pin Drop and The Lost Tourist.
 
 ## Playing together
 
 Open Game Night on Mac, iPad or Apple TV. Each team needs a device with a web browser. Choose different team names. Two teams can start a match, or one team can try How to play.
 
 In Terra, Terra Flags or Terra Origins, choose Party Game on Mac or iPad, or Party Mode on Apple TV. Players can use a phone, tablet or laptop.
+
+In Pin Drop, up to 12 players scan the code on the screen and drop their pins on their own phones. Up to 6 players can also take turns on one Mac, iPad or Apple TV.
+
+The Lost Tourist needs 4 to 8 players. Each player scans the code on the screen and keeps their own phone private.
 
 1. Connect the host and players to the same trusted local network. Ethernet works when the router allows communication with Wi-Fi devices.
 2. Allow local network access on the host. Scan the lobby QR code or type the complete address, including http:// and the port, into a browser.
@@ -26,7 +30,7 @@ Email [game support](mailto:alexpcosta@gmail.com) with the game name, device, so
 
 ## Privacy
 
-This section covers the free releases of the eight games above, starting with build 5 for iOS and tvOS and build 6 for Mac. For older releases, see the earlier [Game Night policy](/game-night) and [privacy policy](/privacy-policy).
+This section covers the free releases of the ten games above. For Pin Drop and The Lost Tourist, it applies from their first version. For the other eight games, it starts with build 5 for iOS and tvOS and build 6 for Mac. For older releases, see the earlier [Game Night policy](/game-night) and [privacy policy](/privacy-policy).
 
 The free releases contain no advertising or in-app purchases. The games do not require an account. They do not send gameplay, player identities or scores to the developer for analytics or advertising.
 
